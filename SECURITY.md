@@ -1,0 +1,7 @@
+# AccessLoop security scope
+
+Do not deploy the synthetic-account demo publicly. Google mode uses account-verified email, signed expiring HttpOnly cookies, same-origin mutations, organizer/event ownership and recipient checks. It uses Google sign-in rather than passwords. Enable HTTPS at the trusted hosting edge, use an HTTPS origin, and keep environment secrets outside Git. If a credential ever appears in chat or Git, revoke it at the provider. Use distinct keys for session signing and storage encryption.
+
+Google mode encrypts the event operations file (volunteer email, invite, roster and audit data) using AES-256-GCM and a separately configured 32-byte data key. The local memory adapter intentionally stores demo reports as files; do not put identities, health details or other personal data in report text. Hindsight receives report text, venue and event context, not volunteer email. There is no public database, arbitrary SQL, executable upload or password store. CSV is bounded plain text, and rendered report text is escaped by React.
+
+Security headers and bounded, in-process throttles are included. Production still needs edge HTTPS configuration, persistent distributed throttling/bot controls if publicly exposed, managed private storage with least-privilege access and resilient backups, log review, secret/dependency scanning in CI, and a separately reviewed deployment configuration. Keep provider API keys in managed secrets. Set the write path to a durable volume on a single server; do not share this file-store across replicas. 

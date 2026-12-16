@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice">
+<defs>
+ <radialGradient id="base" cx=".45" cy=".42" r=".92"><stop stop-color="#fbf3e6"/><stop offset=".54" stop-color="#ebddf5"/><stop offset="1" stop-color="#bdb9e6"/></radialGradient>
+ <linearGradient id="apricot" x1=".04" y1=".03" x2=".74" y2=".67"><stop stop-color="#fcddda"/><stop offset=".43" stop-color="#f7b8be"/><stop offset="1" stop-color="#d3a8e0"/></linearGradient>
+ <linearGradient id="lily" x1=".11" y1=".72" x2=".88" y2=".24"><stop stop-color="#b3afe8"/><stop offset=".47" stop-color="#cbb6ec"/><stop offset="1" stop-color="#fcdecc"/></linearGradient>
+ <linearGradient id="foam" x1=".1" y1=".9" x2=".73" y2=".1"><stop stop-color="#b4e1cb"/><stop offset=".58" stop-color="#d9eedb"/><stop offset="1" stop-color="#ede6f8"/></linearGradient>
+ <filter id="soft" x="-.25" y="-.25" width="1.5" height="1.5"><feGaussianBlur stdDeviation="32"/></filter>
+ <filter id="edge" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="13"/></filter>
+</defs>
+<path fill="url(#base)" d="M0 0h1000v1000H0z"/>
+<g filter="url(#soft)">
+ <path fill="url(#apricot)" d="M-90 0h1180v220c-179 167-334 123-459 38C493 161 394 147 259 221 123 295-6 267-90 204Z"/>
+ <path fill="url(#lily)" opacity=".85" d="M-80 1091V648c211-33 238-320 451-329 200-9 301 222 448 186 71-18 129-75 261-89v675Z"/>
+ <path fill="url(#foam)" d="M-80 1130V877c160-53 281 40 393-103 113-147 224-206 385-131 160 74 243-69 382-81v568Z"/>
+</g>
+<path filter="url(#edge)" opacity=".46" fill="none" stroke="#fff6f7" stroke-width="24" d="M-36 660c198-32 223-328 428-329 188-2 302 210 454 171 72-18 160-88 213-82"/>
+</svg>
